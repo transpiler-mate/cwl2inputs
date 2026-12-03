@@ -19,6 +19,11 @@ limitations under the License.
 Generate a YAML input template for a selected CWL workflow or tool through
 Transpiler-Mate, using cwltool's Python APIs.
 
+!!! important "Python version support"
+
+    Starting with version 0.2.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 - [First steps](tutorials/first-steps.md): generate your first template.
 - [Install](how-to/install.md): install the plugin and runtime.
 - [Use the CLI](how-to/use-cli.md): select a process and output file.

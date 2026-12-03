@@ -33,6 +33,16 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Security
 
+## [0.2.0] - 2026-12-03
+
+### Changed
+
+- Bump the package minor version from 0.1.1 to 0.2.0.
+- Require Python 3.11 or newer, remove the Python 3.10 classifier, and add the Python 3.15 classifier.
+- Set the Hatch test matrix and package workflow Python matrix to Python 3.11–3.15.
+- Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
+- Document Python version support in the README and documentation landing page with notices for version 0.2.0.
+
 ## [0.1.1] - 2026-09-28
 
 ### Changed
@@ -47,6 +57,7 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Explicit process selection and configurable output path, defaulting to `inputs.yaml`.
 - Template-based Python packaging, CI, tests, and Diátaxis documentation.
 
-[Unreleased]: https://github.com/Transpiler-Mate/cwl2inputs/compare/v0.1.1...develop
+[Unreleased]: https://github.com/Transpiler-Mate/cwl2inputs/compare/v0.2.0...develop
+[0.2.0]: https://github.com/Transpiler-Mate/cwl2inputs/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/Transpiler-Mate/cwl2inputs/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/Transpiler-Mate/cwl2inputs/releases/tag/v0.1.0
