@@ -24,9 +24,13 @@ limitations under the License.
 `cwl2inputs` is a Transpiler-Mate plugin that generates an `inputs.yaml` template
 for a selected CWL workflow or tool using cwltool's Python APIs.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Install from source
 
-Use Python 3.10 or newer. From this repository:
+Use Python 3.11 or newer. From this repository:
 
 ```console
 python -m pip install . transpiler-mate-runtime
